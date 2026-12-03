@@ -1,3 +1,6 @@
+<!-- markdownlint-disable-next-line MD033 MD041 -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0-draft/.github/main/images/marks/goi-dark.png"><img alt="" src="https://raw.githubusercontent.com/0-draft/.github/main/images/marks/goi-light.png" width="96"></picture>
+
 # goi
 
 [English](README.md) | **日本語**
