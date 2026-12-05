@@ -9,6 +9,9 @@ A glossary of Japanese words most people know but rarely say themselves. Idioms,
 
 Site: <https://0-draft.github.io/goi/> (English) and <https://0-draft.github.io/goi/ja/> (Japanese)
 
+> [!NOTE]
+> Archived in December 2026 and no longer maintained. The site stays up as it is, but no words are being added and existing entries and source links are not re-checked.
+
 ## What is in here
 
 - Idioms, proverbs and words such as 関の山, 日下開山 and 痘痕も靨, which most people know but rarely say themselves
